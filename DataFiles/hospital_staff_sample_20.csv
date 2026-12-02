@@ -1,0 +1,21 @@
+staff_id,name,department,staff_type,specialization,shift,role
+DOC101,Aarav Mehta,Cardiology,Doctor,Cardiology,,
+DOC102,Diya Sharma,Neurology,Doctor,Neurology,,
+DOC103,Kabir Rao,Orthopedics,Doctor,Orthopedics,,
+DOC104,Ananya Iyer,Pediatrics,Doctor,Pediatrics,,
+DOC105,Ishaan Reddy,Dermatology,Doctor,Dermatology,,
+NUR101,Meera Nair,Emergency,Nurse,,Day,
+NUR102,Arjun Das,ICU,Nurse,,Night,
+NUR103,Sana Khan,Pediatrics,Nurse,,Rotational,
+NUR104,Rohan Patel,Cardiology,Nurse,,Day,
+NUR105,Kavya Menon,Surgery,Nurse,,Night,
+ADM101,Vikram Joshi,Administration,Administrative,,,HR Officer
+ADM102,Pooja Sen,Finance,Administrative,,,Accountant
+ADM103,Neil Thomas,Reception,Administrative,,,Receptionist
+ADM104,Tara Gupta,Records,Administrative,,,Records Manager
+ADM105,Aditya Bose,IT,Administrative,,,IT Coordinator
+DOC106,Ira Kulkarni,Oncology,Doctor,Oncology,,
+DOC107,Dev Malhotra,Radiology,Doctor,Radiology,,
+NUR106,Nisha Pillai,Emergency,Nurse,,Rotational,
+NUR107,Manav Shah,ICU,Nurse,,Day,
+ADM106,Leela Krishnan,Administration,Administrative,,,Office Manager
